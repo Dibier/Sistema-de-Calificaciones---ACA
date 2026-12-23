@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\dmari\\source\\repos\\GestionCalificaciones\\GestionCalificaciones\\GestionCalificaciones.csproj",
+      "projectUniqueName": "C:\\Users\\dmari\\source\\repos\\Sistema-de-Calificaciones---ACA\\GestionCalificaciones\\GestionCalificaciones\\GestionCalificaciones.csproj",
       "projectName": "GestionCalificaciones",
-      "projectPath": "C:\\Users\\dmari\\source\\repos\\GestionCalificaciones\\GestionCalificaciones\\GestionCalificaciones.csproj",
+      "projectPath": "C:\\Users\\dmari\\source\\repos\\Sistema-de-Calificaciones---ACA\\GestionCalificaciones\\GestionCalificaciones\\GestionCalificaciones.csproj",
       "packagesPath": "C:\\Users\\dmari\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\dmari\\source\\repos\\GestionCalificaciones\\GestionCalificaciones\\obj\\",
+      "outputPath": "C:\\Users\\dmari\\source\\repos\\Sistema-de-Calificaciones---ACA\\GestionCalificaciones\\GestionCalificaciones\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
