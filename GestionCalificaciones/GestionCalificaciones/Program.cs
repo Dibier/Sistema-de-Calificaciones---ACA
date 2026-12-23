@@ -4,12 +4,12 @@ using GestionCalificaciones.Services;
 var servicio = new SistemaCalificacionesService();
 
 // Datos semilla
-servicio.Usuarios.AddRange(
-[
+servicio.Usuarios.AddRange(new Usuario[]
+{
     new Usuario { Id = 1, Nombre = "Admin General", Rol = RolUsuario.Admin },
     new Usuario { Id = 2, Nombre = "Docente López", Rol = RolUsuario.Docente },
     new Usuario { Id = 3, Nombre = "Alumno Pérez", Rol = RolUsuario.Alumno }
-]);
+});
 
 servicio.Grupos.Add(new GrupoMateria
 {

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "GestionCalificaciones/1.0.0": {
+        "runtime": {
+          "GestionCalificaciones.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GestionCalificaciones/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

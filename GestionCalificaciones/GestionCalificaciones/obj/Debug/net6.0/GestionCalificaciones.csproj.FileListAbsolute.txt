@@ -1,0 +1,14 @@
+C:\Users\dmari\source\repos\Sistema-de-Calificaciones---ACA\GestionCalificaciones\GestionCalificaciones\obj\Debug\net6.0\GestionCalificaciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dmari\source\repos\Sistema-de-Calificaciones---ACA\GestionCalificaciones\GestionCalificaciones\obj\Debug\net6.0\GestionCalificaciones.AssemblyInfoInputs.cache
+C:\Users\dmari\source\repos\Sistema-de-Calificaciones---ACA\GestionCalificaciones\GestionCalificaciones\obj\Debug\net6.0\GestionCalificaciones.AssemblyInfo.cs
+C:\Users\dmari\source\repos\Sistema-de-Calificaciones---ACA\GestionCalificaciones\GestionCalificaciones\obj\Debug\net6.0\GestionCalificaciones.csproj.CoreCompileInputs.cache
+C:\Users\dmari\source\repos\Sistema-de-Calificaciones---ACA\GestionCalificaciones\GestionCalificaciones\bin\Debug\net6.0\GestionCalificaciones.exe
+C:\Users\dmari\source\repos\Sistema-de-Calificaciones---ACA\GestionCalificaciones\GestionCalificaciones\bin\Debug\net6.0\GestionCalificaciones.deps.json
+C:\Users\dmari\source\repos\Sistema-de-Calificaciones---ACA\GestionCalificaciones\GestionCalificaciones\bin\Debug\net6.0\GestionCalificaciones.runtimeconfig.json
+C:\Users\dmari\source\repos\Sistema-de-Calificaciones---ACA\GestionCalificaciones\GestionCalificaciones\bin\Debug\net6.0\GestionCalificaciones.dll
+C:\Users\dmari\source\repos\Sistema-de-Calificaciones---ACA\GestionCalificaciones\GestionCalificaciones\bin\Debug\net6.0\GestionCalificaciones.pdb
+C:\Users\dmari\source\repos\Sistema-de-Calificaciones---ACA\GestionCalificaciones\GestionCalificaciones\obj\Debug\net6.0\GestionCalificaciones.dll
+C:\Users\dmari\source\repos\Sistema-de-Calificaciones---ACA\GestionCalificaciones\GestionCalificaciones\obj\Debug\net6.0\refint\GestionCalificaciones.dll
+C:\Users\dmari\source\repos\Sistema-de-Calificaciones---ACA\GestionCalificaciones\GestionCalificaciones\obj\Debug\net6.0\GestionCalificaciones.pdb
+C:\Users\dmari\source\repos\Sistema-de-Calificaciones---ACA\GestionCalificaciones\GestionCalificaciones\obj\Debug\net6.0\GestionCalificaciones.genruntimeconfig.cache
+C:\Users\dmari\source\repos\Sistema-de-Calificaciones---ACA\GestionCalificaciones\GestionCalificaciones\obj\Debug\net6.0\ref\GestionCalificaciones.dll

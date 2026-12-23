@@ -1,13 +1,14 @@
-﻿using GestionCalificaciones.Models;
+﻿using System.Linq;
+using GestionCalificaciones.Models;
 
 namespace GestionCalificaciones.Services;
 
 public class SistemaCalificacionesService
 {
-    public List<Usuario> Usuarios { get; } = [];
-    public List<GrupoMateria> Grupos { get; } = [];
-    public List<SolicitudInscripcion> Solicitudes { get; } = [];
-    public List<Inscripcion> Inscripciones { get; } = [];
+    public List<Usuario> Usuarios { get; } = new List<Usuario>();
+    public List<GrupoMateria> Grupos { get; } = new List<GrupoMateria>();
+    public List<SolicitudInscripcion> Solicitudes { get; } = new List<SolicitudInscripcion>();
+    public List<Inscripcion> Inscripciones { get; } = new List<Inscripcion>();
 
     private int _nextSolicitudId = 1;
     private int _nextInscripcionId = 1;
