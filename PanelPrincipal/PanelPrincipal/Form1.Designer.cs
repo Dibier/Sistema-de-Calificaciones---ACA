@@ -33,13 +33,13 @@
             this.btnDenegar = new System.Windows.Forms.Button();
             this.btnAprobar = new System.Windows.Forms.Button();
             this.btnSolicitar = new System.Windows.Forms.Button();
-            this.btnSalir = new System.Windows.Forms.Button();
-            this.lblSesion = new System.Windows.Forms.Label();
-            this.lblAlumno = new System.Windows.Forms.Label();
-            this.cboAlumno = new System.Windows.Forms.ComboBox();
-            this.lblGrupo = new System.Windows.Forms.Label();
-            this.cboGrupo = new System.Windows.Forms.ComboBox();
             this.panelEspacio = new System.Windows.Forms.Panel();
+            this.cboGrupo = new System.Windows.Forms.ComboBox();
+            this.lblGrupo = new System.Windows.Forms.Label();
+            this.cboAlumno = new System.Windows.Forms.ComboBox();
+            this.lblAlumno = new System.Windows.Forms.Label();
+            this.lblSesion = new System.Windows.Forms.Label();
+            this.btnSalir = new System.Windows.Forms.Button();
             this.panelResumen = new System.Windows.Forms.Panel();
             this.lblResumen = new System.Windows.Forms.Label();
             this.tabs = new System.Windows.Forms.TabControl();
@@ -83,7 +83,7 @@
             this.panelAcciones.Dock = System.Windows.Forms.DockStyle.Left;
             this.panelAcciones.Location = new System.Drawing.Point(0, 70);
             this.panelAcciones.Name = "panelAcciones";
-            this.panelAcciones.Padding = new System.Windows.Forms.Padding(12, 12, 12, 12);
+            this.panelAcciones.Padding = new System.Windows.Forms.Padding(12);
             this.panelAcciones.Size = new System.Drawing.Size(210, 470);
             this.panelAcciones.TabIndex = 7;
             // 
@@ -93,7 +93,7 @@
             this.btnNota.Dock = System.Windows.Forms.DockStyle.Top;
             this.btnNota.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnNota.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnNota.Location = new System.Drawing.Point(12, 248);
+            this.btnNota.Location = new System.Drawing.Point(12, 244);
             this.btnNota.Name = "btnNota";
             this.btnNota.Size = new System.Drawing.Size(186, 42);
             this.btnNota.TabIndex = 3;
@@ -108,7 +108,7 @@
             this.btnDenegar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnDenegar.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnDenegar.ForeColor = System.Drawing.Color.White;
-            this.btnDenegar.Location = new System.Drawing.Point(12, 206);
+            this.btnDenegar.Location = new System.Drawing.Point(12, 202);
             this.btnDenegar.Name = "btnDenegar";
             this.btnDenegar.Size = new System.Drawing.Size(186, 42);
             this.btnDenegar.TabIndex = 2;
@@ -123,7 +123,7 @@
             this.btnAprobar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAprobar.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAprobar.ForeColor = System.Drawing.Color.White;
-            this.btnAprobar.Location = new System.Drawing.Point(12, 164);
+            this.btnAprobar.Location = new System.Drawing.Point(12, 160);
             this.btnAprobar.Name = "btnAprobar";
             this.btnAprobar.Size = new System.Drawing.Size(186, 42);
             this.btnAprobar.TabIndex = 1;
@@ -139,13 +139,57 @@
             this.btnSolicitar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSolicitar.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSolicitar.ForeColor = System.Drawing.Color.White;
-            this.btnSolicitar.Location = new System.Drawing.Point(12, 122);
+            this.btnSolicitar.Location = new System.Drawing.Point(12, 118);
             this.btnSolicitar.Name = "btnSolicitar";
             this.btnSolicitar.Size = new System.Drawing.Size(186, 42);
             this.btnSolicitar.TabIndex = 0;
             this.btnSolicitar.Text = "Solicitar inscripción";
             this.btnSolicitar.UseVisualStyleBackColor = false;
             this.btnSolicitar.Click += new System.EventHandler(this.btnSolicitar_Click);
+            // 
+            // panelEspacio
+            // 
+            this.panelEspacio.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(244)))), ((int)(((byte)(247)))));
+            this.panelEspacio.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panelEspacio.Location = new System.Drawing.Point(12, 104);
+            this.panelEspacio.Name = "panelEspacio";
+            this.panelEspacio.Size = new System.Drawing.Size(186, 14);
+            this.panelEspacio.TabIndex = 12;
+            // 
+            // cboGrupo
+            // 
+            this.cboGrupo.Dock = System.Windows.Forms.DockStyle.Top;
+            this.cboGrupo.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cboGrupo.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cboGrupo.FormattingEnabled = true;
+            this.cboGrupo.Location = new System.Drawing.Point(12, 81);
+            this.cboGrupo.Name = "cboGrupo";
+            this.cboGrupo.Size = new System.Drawing.Size(186, 23);
+            this.cboGrupo.TabIndex = 11;
+            // 
+            // lblGrupo
+            // 
+            this.lblGrupo.Dock = System.Windows.Forms.DockStyle.Top;
+            this.lblGrupo.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblGrupo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(60)))), ((int)(((byte)(60)))));
+            this.lblGrupo.Location = new System.Drawing.Point(12, 53);
+            this.lblGrupo.Name = "lblGrupo";
+            this.lblGrupo.Padding = new System.Windows.Forms.Padding(0, 8, 0, 0);
+            this.lblGrupo.Size = new System.Drawing.Size(186, 28);
+            this.lblGrupo.TabIndex = 10;
+            this.lblGrupo.Text = "Grupo-Materia";
+            this.lblGrupo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // cboAlumno
+            // 
+            this.cboAlumno.Dock = System.Windows.Forms.DockStyle.Top;
+            this.cboAlumno.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cboAlumno.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cboAlumno.FormattingEnabled = true;
+            this.cboAlumno.Location = new System.Drawing.Point(12, 30);
+            this.cboAlumno.Name = "cboAlumno";
+            this.cboAlumno.Size = new System.Drawing.Size(186, 23);
+            this.cboAlumno.TabIndex = 9;
             // 
             // lblAlumno
             // 
@@ -158,50 +202,6 @@
             this.lblAlumno.TabIndex = 8;
             this.lblAlumno.Text = "Alumno";
             this.lblAlumno.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            // 
-            // cboAlumno
-            // 
-            this.cboAlumno.Dock = System.Windows.Forms.DockStyle.Top;
-            this.cboAlumno.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cboAlumno.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cboAlumno.FormattingEnabled = true;
-            this.cboAlumno.Location = new System.Drawing.Point(12, 30);
-            this.cboAlumno.Name = "cboAlumno";
-            this.cboAlumno.Size = new System.Drawing.Size(186, 25);
-            this.cboAlumno.TabIndex = 9;
-            // 
-            // lblGrupo
-            // 
-            this.lblGrupo.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblGrupo.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblGrupo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(60)))), ((int)(((byte)(60)))));
-            this.lblGrupo.Location = new System.Drawing.Point(12, 55);
-            this.lblGrupo.Name = "lblGrupo";
-            this.lblGrupo.Padding = new System.Windows.Forms.Padding(0, 8, 0, 0);
-            this.lblGrupo.Size = new System.Drawing.Size(186, 28);
-            this.lblGrupo.TabIndex = 10;
-            this.lblGrupo.Text = "Grupo-Materia";
-            this.lblGrupo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            // 
-            // cboGrupo
-            // 
-            this.cboGrupo.Dock = System.Windows.Forms.DockStyle.Top;
-            this.cboGrupo.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cboGrupo.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cboGrupo.FormattingEnabled = true;
-            this.cboGrupo.Location = new System.Drawing.Point(12, 83);
-            this.cboGrupo.Name = "cboGrupo";
-            this.cboGrupo.Size = new System.Drawing.Size(186, 25);
-            this.cboGrupo.TabIndex = 11;
-            // 
-            // panelEspacio
-            // 
-            this.panelEspacio.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(244)))), ((int)(((byte)(247)))));
-            this.panelEspacio.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panelEspacio.Location = new System.Drawing.Point(12, 108);
-            this.panelEspacio.Name = "panelEspacio";
-            this.panelEspacio.Size = new System.Drawing.Size(186, 14);
-            this.panelEspacio.TabIndex = 12;
             // 
             // lblSesion
             // 

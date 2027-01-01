@@ -28,5 +28,10 @@ namespace PanelPrincipal
             UsuarioLogueado = resultado.UsuarioLogueado;
             DialogResult = DialogResult.OK;
         }
+
+        private void txtUsuario_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

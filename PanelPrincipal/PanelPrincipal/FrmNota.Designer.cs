@@ -41,7 +41,7 @@
             this.lblIndicacion.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblIndicacion.Location = new System.Drawing.Point(24, 22);
             this.lblIndicacion.Name = "lblIndicacion";
-            this.lblIndicacion.Size = new System.Drawing.Size(191, 17);
+            this.lblIndicacion.Size = new System.Drawing.Size(157, 17);
             this.lblIndicacion.TabIndex = 0;
             this.lblIndicacion.Text = "Nota definitiva (0.0 a 5.0):";
             // 
@@ -63,6 +63,7 @@
             this.nudNota.Name = "nudNota";
             this.nudNota.Size = new System.Drawing.Size(272, 27);
             this.nudNota.TabIndex = 1;
+            this.nudNota.ValueChanged += new System.EventHandler(this.nudNota_ValueChanged);
             // 
             // btnGuardar
             // 
@@ -77,6 +78,7 @@
             this.btnGuardar.TabIndex = 2;
             this.btnGuardar.Text = "Guardar";
             this.btnGuardar.UseVisualStyleBackColor = false;
+            this.btnGuardar.Click += new System.EventHandler(this.btnGuardar_Click);
             // 
             // btnCancelar
             // 
@@ -91,6 +93,7 @@
             this.btnCancelar.TabIndex = 3;
             this.btnCancelar.Text = "Cancelar";
             this.btnCancelar.UseVisualStyleBackColor = false;
+            this.btnCancelar.Click += new System.EventHandler(this.btnCancelar_Click);
             // 
             // FrmNota
             // 

@@ -13,5 +13,20 @@ namespace PanelPrincipal
         {
             get { return nudNota.Value; }
         }
+
+        private void btnGuardar_Click(object sender, System.EventArgs e)
+        {
+
+        }
+
+        private void btnCancelar_Click(object sender, System.EventArgs e)
+        {
+
+        }
+
+        private void nudNota_ValueChanged(object sender, System.EventArgs e)
+        {
+
+        }
     }
 }

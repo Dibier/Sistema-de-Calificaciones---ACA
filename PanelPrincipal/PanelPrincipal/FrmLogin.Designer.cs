@@ -45,7 +45,7 @@
             this.lblTituloLogin.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(78)))), ((int)(((byte)(121)))));
             this.lblTituloLogin.Location = new System.Drawing.Point(30, 22);
             this.lblTituloLogin.Name = "lblTituloLogin";
-            this.lblTituloLogin.Size = new System.Drawing.Size(145, 30);
+            this.lblTituloLogin.Size = new System.Drawing.Size(141, 30);
             this.lblTituloLogin.TabIndex = 0;
             this.lblTituloLogin.Text = "Iniciar sesión";
             // 
@@ -55,7 +55,7 @@
             this.lblUsuario.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblUsuario.Location = new System.Drawing.Point(30, 74);
             this.lblUsuario.Name = "lblUsuario";
-            this.lblUsuario.Size = new System.Drawing.Size(55, 17);
+            this.lblUsuario.Size = new System.Drawing.Size(56, 17);
             this.lblUsuario.TabIndex = 1;
             this.lblUsuario.Text = "Usuario:";
             // 
@@ -67,6 +67,7 @@
             this.txtUsuario.Name = "txtUsuario";
             this.txtUsuario.Size = new System.Drawing.Size(320, 25);
             this.txtUsuario.TabIndex = 2;
+            this.txtUsuario.TextChanged += new System.EventHandler(this.txtUsuario_TextChanged);
             // 
             // lblClave
             // 
